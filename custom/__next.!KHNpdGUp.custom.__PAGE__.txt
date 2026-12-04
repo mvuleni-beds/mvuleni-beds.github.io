@@ -1,0 +1,33 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/2kf8jcm477dnr.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/_next/static/chunks/1qlpw470dxwrm.js"
+c:"/_next/static/chunks/3i-v9xylnc170.js"
+d:"/_next/static/chunks/2nj02xuc8ejm-.js"
+e:"/_next/static/chunks/40pjhvpaemhvd.js"
+f:I[38286,["$4","$b","$c","$d","$e"],"Eyebrow"]
+10:I[38286,["$4","$b","$c","$d","$e"],"Reveal"]
+11:I[94686,["$4","$b","$c","$d","$e"],"QuoteWizard"]
+12:I[97367,["$4"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$4"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$4"],"$18"]
+1a:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"mx-auto max-w-7xl px-4 pt-32 sm:px-8 sm:pt-40","children":["$","div",null,{"className":"grid gap-12 lg:grid-cols-[1fr_1.35fr] lg:gap-16","children":[["$","div",null,{"className":"lg:sticky lg:top-28 lg:self-start","children":[["$","$Lf",null,{"children":"Custom build"}],["$","h1",null,{"className":"font-display mt-5 text-5xl leading-[0.98] font-semibold sm:text-7xl","children":["Dream it.",["$","br",null,{}],["$","span",null,{"className":"text-brand","children":"We'll build it."}]]}],["$","p",null,{"className":"mt-6 max-w-md text-lg leading-relaxed text-ink/60","children":"Odd-sized room? Specific headboard height? A bed that matches the couch? Tell us in three quick steps and we'll come back with a price in rands."}],["$","$L10",null,{"className":"mt-10 rounded-[2rem] bg-sand p-6","children":[["$","h3",null,{"className":"font-display text-xl font-semibold","children":"Standard SA bed sizes"}],["$","dl",null,{"className":"mt-4 divide-y divide-ink/10","children":[["$","div","Single",{"className":"grid grid-cols-[1fr_auto] items-baseline gap-4 py-2.5 text-sm","children":[["$","dt",null,{"className":"font-semibold whitespace-nowrap","children":"Single"}],["$","dd",null,{"className":"text-right whitespace-nowrap text-ink/60 tabular-nums","children":"92 × 188 cm"}]]}],["$","div","Three-quarter",{"className":"grid grid-cols-[1fr_auto] items-baseline gap-4 py-2.5 text-sm","children":[["$","dt",null,{"className":"font-semibold whitespace-nowrap","children":"Three-quarter"}],["$","dd",null,{"className":"text-right whitespace-nowrap text-ink/60 tabular-nums","children":"107 × 188 cm"}]]}],["$","div","Double",{"className":"grid grid-cols-[1fr_auto] items-baseline gap-4 py-2.5 text-sm","children":[["$","dt",null,{"className":"font-semibold whitespace-nowrap","children":"Double"}],["$","dd",null,{"className":"text-right whitespace-nowrap text-ink/60 tabular-nums","children":"137 × 188 cm"}]]}],["$","div","Queen",{"className":"grid grid-cols-[1fr_auto] items-baseline gap-4 py-2.5 text-sm","children":[["$","dt",null,{"className":"font-semibold whitespace-nowrap","children":"Queen"}],["$","dd",null,{"className":"text-right whitespace-nowrap text-ink/60 tabular-nums","children":"152 × 188 cm"}]]}],["$","div","King",{"className":"grid grid-cols-[1fr_auto] items-baseline gap-4 py-2.5 text-sm","children":[["$","dt",null,{"className":"font-semibold whitespace-nowrap","children":"King"}],["$","dd",null,{"className":"text-right whitespace-nowrap text-ink/60 tabular-nums","children":"183 × 188 cm"}]]}]]}],["$","p",null,{"className":"mt-3 text-xs text-ink/50","children":"Other sizes? We make those too."}]]}]]}],["$","$L11",null,{}]]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/40pjhvpaemhvd.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$9"}}]]
+2:[["children",{"s":"custom","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(site)","h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f5f2eb"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Custom builds – get a quote · Mvuleni Beds"}],["$","meta","1",{"name":"description","content":"Mvuleni Beds and Furnishers — bed sets, mattresses, bed bases, headboards and pedestals in Chiawelo, Soweto, Johannesburg. Every range priced in rands. Cash or EFT, delivered around Chiawelo and surrounding Soweto neighbourhoods. Delivery R150 in Soweto."}],["$","meta","2",{"name":"author","content":"Mvuleni Beds and Furnishers Pty Ltd"}],["$","meta","3",{"name":"keywords","content":"beds Soweto,bed sets Chiawelo,mattress Johannesburg,bed base Soweto,headboards Soweto,pedestals Chiawelo,Mvuleni Beds"}],["$","meta","4",{"property":"og:title","content":"Mvuleni Beds — Quality BEDS for Quality Sleep"}],["$","meta","5",{"property":"og:description","content":"Bed sets, mattresses, bases, headboards and pedestals made to order in Chiawelo, Soweto. Real prices in rands, cash or EFT, delivered around Chiawelo."}],["$","meta","6",{"property":"og:site_name","content":"Mvuleni Beds"}],["$","meta","7",{"property":"og:locale","content":"en_ZA"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Mvuleni Beds — Quality BEDS for Quality Sleep"}],["$","meta","11",{"name":"twitter:description","content":"Bed sets, mattresses, bases, headboards and pedestals made to order in Chiawelo, Soweto. Real prices in rands, cash or EFT, delivered around Chiawelo."}],["$","link","12",{"rel":"icon","href":"/icon.svg?icon.30b7jpz5205gy.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","13",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$9"}},"a":"$@1c","u":"$@1d","b":"CPOlrQusA2U2nFHq0BpEn"}
+14:null
+1d:true
+9:300
+9:C
+1c:0
+7:"$undefined"
+1b:"$undefined"
+15:"$undefined"

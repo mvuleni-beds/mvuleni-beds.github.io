@@ -1,0 +1,9 @@
+:HL["/_next/static/chunks/08__i11sl_8aq.css","style"]
+:HL["/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/8056169c9d560660-s.p.41rroleoq1br7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/images/workshop.jpg","image"]
+:HL["/images/upholstery.jpg","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"about","h":64,"c":"$Q3"}]]
+1:[["children",{"s":"(site)","h":32,"c":"$Q2"}]]
+0:{"b":"CPOlrQusA2U2nFHq0BpEn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

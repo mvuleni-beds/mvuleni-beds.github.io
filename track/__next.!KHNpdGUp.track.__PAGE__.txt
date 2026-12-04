@@ -1,0 +1,31 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/2kf8jcm477dnr.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/_next/static/chunks/1qlpw470dxwrm.js"
+c:"/_next/static/chunks/3i-v9xylnc170.js"
+d:"/_next/static/chunks/2nj02xuc8ejm-.js"
+e:"/_next/static/chunks/2ff8recdk335x.js"
+f:I[71123,["$4","$b","$c","$d","$e"],"TrackForm"]
+10:I[97367,["$4"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$4"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$4"],"$16"]
+18:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"mx-auto max-w-xl px-4 pt-32 sm:pt-44","children":[["$","h1",null,{"className":"font-display text-5xl font-semibold sm:text-6xl","children":"Track your order"}],["$","p",null,{"className":"mt-3 mb-8 text-lg text-ink/60","children":"Enter the reference from your confirmation (starts with MB-) and your phone number. Live tracking is not online yet — WhatsApp us and we'll update you personally."}],["$","div",null,{"className":"mb-8 rounded-2xl bg-white p-5 text-sm text-ink/65","children":[["$","span",null,{"className":"font-semibold text-ink","children":"Rather just ask?"}]," Call ","060 446 5237"," or WhatsApp ","078 744 7820"," — both numbers reach us directly."]}],["$","$Lf",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/2ff8recdk335x.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$9"}}]]
+2:[["children",{"s":"track","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":"(site)","h":32,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f5f2eb"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Track your order · Mvuleni Beds"}],["$","meta","1",{"name":"description","content":"Mvuleni Beds and Furnishers — bed sets, mattresses, bed bases, headboards and pedestals in Chiawelo, Soweto, Johannesburg. Every range priced in rands. Cash or EFT, delivered around Chiawelo and surrounding Soweto neighbourhoods. Delivery R150 in Soweto."}],["$","meta","2",{"name":"author","content":"Mvuleni Beds and Furnishers Pty Ltd"}],["$","meta","3",{"name":"keywords","content":"beds Soweto,bed sets Chiawelo,mattress Johannesburg,bed base Soweto,headboards Soweto,pedestals Chiawelo,Mvuleni Beds"}],["$","meta","4",{"property":"og:title","content":"Mvuleni Beds — Quality BEDS for Quality Sleep"}],["$","meta","5",{"property":"og:description","content":"Bed sets, mattresses, bases, headboards and pedestals made to order in Chiawelo, Soweto. Real prices in rands, cash or EFT, delivered around Chiawelo."}],["$","meta","6",{"property":"og:site_name","content":"Mvuleni Beds"}],["$","meta","7",{"property":"og:locale","content":"en_ZA"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Mvuleni Beds — Quality BEDS for Quality Sleep"}],["$","meta","11",{"name":"twitter:description","content":"Bed sets, mattresses, bases, headboards and pedestals made to order in Chiawelo, Soweto. Real prices in rands, cash or EFT, delivered around Chiawelo."}],["$","link","12",{"rel":"icon","href":"/icon.svg?icon.30b7jpz5205gy.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","13",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"CPOlrQusA2U2nFHq0BpEn"}
+12:null
+1b:true
+9:300
+9:C
+1a:0
+7:"$undefined"
+19:"$undefined"
+13:"$undefined"
